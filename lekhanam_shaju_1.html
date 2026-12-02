@@ -1,0 +1,597 @@
+
+<!DOCTYPE html>
+<html lang="ml">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>പൗലോസിന്റെ സഭാ പരിപാലനം കൊരിന്ത്യ ലേഖനം ഒരു പഠനം</title>
+
+    <!-- Malayalam Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+    <style>
+
+        /* ================= GLOBAL ================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: "Noto Sans Malayalam", Arial, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+
+        /* ================= CONTAINER ================= */
+
+        .container {
+            width: 92%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+
+       
+        /* ================= NAVIGATION ================= */
+
+        .navbar {
+            background: #111;
+            width: 100%;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            padding: 14px 0;
+        }
+
+        .navbar a {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .navbar a:hover {
+            color: #d71920;
+        }
+
+
+        /* ================= FULL NEWS ================= */
+
+        .full-news-container {
+            width: 92%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 50px 0 70px;
+        }
+
+        .full-news {
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+        }
+
+
+        /* ================= CATEGORY ================= */
+
+        .news-category {
+            display: inline-block;
+            color: #d71920;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+
+        /* ================= NEWS TITLE ================= */
+
+        .full-news h1 {
+            font-size: 36px;
+            line-height: 1.5;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+
+        /* ================= DATE ================= */
+
+        .news-date {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+
+        /* ================= NEWS IMAGE ================= */
+
+        /* ================= NEWS IMAGE ================= */
+
+.full-news-image {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    max-height: 550px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    margin: 0 auto 30px auto;
+    border-radius: 8px;
+}
+
+
+        /* ================= NEWS CONTENT ================= */
+
+        .full-news-content p {
+            font-size: 17px;
+            line-height: 2;
+            color: #333;
+            margin-bottom: 22px;
+        }
+
+
+        /* ================= BACK BUTTON ================= */
+
+        .back-button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 20px;
+            background: #d71920;
+            color: #ffffff;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .back-button:hover {
+            background: #b9151b;
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        .footer {
+            background: #111;
+            color: #ffffff;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+            padding: 45px 0;
+        }
+
+        .footer h2 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .footer h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .footer p {
+            color: #ccc;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 5px;
+        }
+
+        .copyright {
+            border-top: 1px solid #333;
+            text-align: center;
+            color: #aaa;
+            font-size: 12px;
+            padding: 15px;
+        }
+
+
+        /* ================= MOBILE ================= */
+
+        @media (max-width: 768px) {
+
+            .container {
+                width: 92%;
+            }
+
+            /* Header */
+
+            .header {
+                padding: 12px 0;
+            }
+
+            .header-inner {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .logo {
+                width: 100%;
+                justify-content: center;
+                gap: 8px;
+            }
+
+            .logo img {
+                width: 42px;
+                height: 42px;
+            }
+
+            .logo a {
+                font-size: 18px;
+                line-height: 1.3;
+                text-align: center;
+            }
+
+
+            /* Search */
+
+            .search-box {
+                width: 100%;
+                max-width: 400px;
+            }
+
+            .search-box input {
+                min-width: 0;
+            }
+
+
+            /* Navigation */
+
+            .navbar {
+                overflow-x: auto;
+            }
+
+            .navbar ul {
+                width: max-content;
+                gap: 22px;
+                padding: 13px 15px;
+            }
+
+            .navbar a {
+                font-size: 13px;
+                white-space: nowrap;
+            }
+
+
+            /* News */
+
+            .full-news-container {
+                width: 94%;
+                padding: 25px 0 40px;
+            }
+
+            .full-news {
+                padding: 20px 15px;
+                border-radius: 8px;
+            }
+
+            .full-news h1 {
+                font-size: 25px;
+                line-height: 1.5;
+            }
+
+            .news-date {
+                font-size: 12px;
+                margin-bottom: 18px;
+            }
+
+         .full-news-image {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    margin: 0 auto 22px auto;
+}
+
+            .full-news-content p {
+                font-size: 15px;
+                line-height: 1.9;
+                margin-bottom: 18px;
+            }
+
+
+            /* Back Button */
+
+            .back-button {
+                width: 100%;
+                text-align: center;
+            }
+
+
+            /* Footer */
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 25px;
+                padding: 35px 0;
+            }
+
+            .footer h2 {
+                font-size: 19px;
+            }
+
+            .footer h3 {
+                font-size: 17px;
+            }
+
+            .footer p {
+                font-size: 13px;
+            }
+
+        }
+
+
+        /* ================= SMALL MOBILE ================= */
+
+        @media (max-width: 450px) {
+
+            .container {
+                width: 94%;
+            }
+
+            .logo img {
+                width: 38px;
+                height: 38px;
+            }
+
+            .logo a {
+                font-size: 16px;
+            }
+
+            .full-news h1 {
+                font-size: 22px;
+            }
+
+            .full-news-content p {
+                font-size: 14px;
+                line-height: 1.9;
+            }
+
+            .full-news-image {
+                max-height: 240px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+<header class="header">
+    <a href="index.html">
+    <div class="container header-inner">
+
+        <div class="logo">
+    <img src="VOC Logo.png" alt="logo">
+
+    <div class="logo-text">
+        <a href="index.html">VOC TV CHANNEL - 24 HRS</a>
+
+<p class="malayalam">സുവിശേഷം അതിവേഗം അനേകരിലേക്ക്</p>    </div>
+    </div>
+</div>
+
+        <!-- <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="വാർത്ത തിരയുക..."
+            >
+            <button onclick="searchNews()">🔍</button>
+        </div> -->
+
+    </div>
+
+</header>
+
+
+
+   <!-- ================= NAVIGATION ================= -->
+
+<nav class="navbar">
+
+    <div class="container">
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="advisory.html">Advisory Board</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+
+    </div>
+
+</nav>
+
+<!-- =========================
+     SINGLE ADVERTISEMENT
+========================= -->
+
+<section class="ad-section">
+
+    <a href="#" class="single-ad" target="_blank">
+        <img
+            src="Images/Tiny Army Site Ad.png"
+            alt="Advertisement"
+        >
+    </a>
+
+</section>
+<section class="ad-section">
+
+    <a href="#" class="single-ad" target="_blank">
+        <img
+            src="Images/Tract Site Ad.png"
+            alt="Advertisement"
+        >
+    </a>
+
+</section>
+
+    <!-- ================= FULL NEWS ================= -->
+
+    <main class="full-news-container">
+
+        <article class="full-news">
+
+
+            <!-- Category -->
+
+            <!-- Title -->
+
+            <h1>
+പൗലോസിന്റെ സഭാ പരിപാലനം കൊരിന്ത്യ ലേഖനം ഒരു പഠനം - ബ്രദർ. ഷാജു കെ ജോസ്          </h1>
+
+
+            <!-- Date -->
+
+            <div class="news-date">
+                ഡിസംബർ 02, 2026
+            </div>
+
+<img
+                src="Images/Paul_church_maintenance.jpg"
+                class="full-news-image"
+            >
+
+
+            <!-- Full News -->
+
+            <div class="full-news-content">
+
+                <p>
+യെരുശലേം ഒഴികെ കൊരിന്ത് ഉൾപ്പെടെ മറ്റ് ഒരിടത്തും ക്രിസ്ത്യാനികൾ കൂടി വരാനുള്ള സ്ഥലമുണ്ടായിരുന്നില്ല. മതപീഢനങ്ങൾക്കുശേഷം ഏകദേശം 200 വർഷങ്ങൾക്കുശേഷം ആണ് ഓരോ വീടുകളിലും ഹോളുകളിലും കൂടി വരവ് ആരംഭിച്ചത്. ഈ കുടി വരവിൽ ക്രിസ്‌തുവിൻ്റെ ഐക്യതയിൽ കൂടിവരുന്നതിന് പുറമെ തമ്മിൽ തമ്മിൽ മത്സരിച്ചിരുന്നു. അധികാരത്തിൻ്റെ വടംവലി അന്നും ഉണ്ടായിരുന്നു.
+
+കൊരിന്തിൽ 3 വിഭാഗങ്ങൾ ആയി മാറി എന്ന് ചരിത്രം രേഖപ്പെടുത്തുന്നു. പൗലോസ് ആണ് കൊരിന്ത് സഭാ സ്ഥാപിച്ചത്. ഒരു കൂട്ടർ പൗലോസിൻ്റെ പക്ഷക്കാർ. രണ്ടാമത്തെ കൂട്ടർ പത്രൊസിന്റെ. മൂന്നാമത്തെ കുട്ടൽ അപ്പല്ലൊസിൻ്റെ പക്ഷക്കാർ. അപ്പൊ. പ്ര 18:24, 19:1, ഈ മുന്നു കുട്ടരും ക്രിസ്തുവിനെ തന്നെയാണ് പ്രസംഗിച്ചിരുന്നത്. സഭ ഉൾപ്പിരിവിൻ്റെ വക്കത്തായി എത്തി നിൽക്കുന്ന സമയം ആയിരുന്നു.
+
+ആദ്യത്തെ 12 വാക്യത്തിൽ (1 കൊരി 1-12) ക്രിസ്തു‌വിനെകുറിച്ച് 10 പ്രാവശ്യം പറഞ്ഞ് നിങ്ങൾ ക്രിസ്തുവിൽ ഒന്നായിരിക്കണം എന്ന് പറഞ്ഞു പൗലോസ് അവരെ ഉപദേശിച്ചിരുന്നു. അവയിൽ ചിലത് 1-ാം വാക്യത്തിൽ ക്രിസ്‌തുവിൻ്റെ അപ്പൊസ്തോലൻ 2-ാം വാക്യത്തിൽ ക്രിസ്‌തുയേശുവിൽ വിശുദ്ധീകരിക്കപ്പെട്ടവരും അവൻ്റെ നാമത്തിൽ വിളിച്ച് അപേക്ഷിക്കുന്നവരും (മറ്റൊരു നാമത്തിൽ ആരാധന കഴിക്കരുത്. പ്രാർത്ഥിക്കരുത്) 3-ാം വാക്യത്തിൽ യേശുക്രിസ്‌തുവിൽ നിന്ന് കൃപയും സമാധാനവും 6-ാം വാക്യത്തിൽ അവനിൽ സമ്പന്നരായിതീർന്നു. 8-ാം വാക്യത്തിൽ അവൻ നിങ്ങളെ ഉറപ്പിക്കും. 9-ാം വാക്യത്തിൽ ക്രിസ്‌തുയേശുവിൻ്റെ കൂട്ടായ്‌മ 10-ാം വാക്യത്തിൽ ഏക അഭിപ്രായത്തിൽ യോജിച്ച് ഇരിക്കുവാൻ യേശുവിൻ്റെ നാമത്തിൽ പ്രബോധിച്ചിരിക്കുന്നു. 11,12 വാക്യങ്ങളിൽ പക്ഷം പിടിച്ചിരിക്കുന്ന കാരണത്തെ കുറിച്ച് പ്രബോധിച്ചിരുന്നു. പൗലോസ് കൊരിന്ത്യർക്ക് ഈ ലേഖനം എഴുതുന്നതിന്റെ പ്രധാന ലക്ഷ്യം പ്രശ്‌നങ്ങൾ പരിഹാരം വരുന്നതിനു വേണ്ടിയാണ്. ധാർമ്മികമായി അധ:പതിച്ച നിലയിൽ ആയിരുന്നു കൊരിന്ത്യസഭ സഞ്ചരിച്ചിരുന്നത്. അക്വിലാവ് പ്രിസ്ക്ക എന്നീ ദമ്പതിമാരോട് ചേർന്ന് താമസിക്കുകയും കൂടാരപണി ചെയ്‌തു ജീവിക്കുകയും ചെയ്‌തു. ഇതിൽ നിന്നും സുവിശേഷ വേലയ്ക്ക് തൊഴിൽ ചെയ്‌ത് ജീവിച്ചിരുന്നതിൽ തെറ്റില്ല എന്ന് പൗലോസിൽ നിന്ന് മനസ്സിലാക്കുന്നു. കൊരിന്തിൽ വെച്ചാണ് തെസലോനിക്യർക്കുള്ള രണ്ട് ലേഖനങ്ങളും എഴുതുന്നത് ഇവിടെ എതിർപ്പുകൾ നേരിട്ടു എന്ന് ചരിത്രം രേഖപ്പെടുത്തുന്നു. അതു കൊണ്ട് തീത്തോസ്, യുസ്തെതൊസ് എന്ന ഭക്തനായ യെഹൂദൻ്റെ ഭവനത്തിലേക്ക് മാറ്റി എന്ന് ചരിത്രം പറയുന്നു. 18 മാസക്കാലം പൗലോസ് കൊരിന്തിൽ താമസിച്ചതായി പറയുന്നു. അപ്പോ. 18:11 പൗലോസ് അവിടെ നിന്ന് പോയശേഷം എഫസൊസിൽ നിന്ന് അപ്പല്ലൊസ് കടന്നുവന്ന് കൊരിന്ത് സഭയിൽ ശുശ്രൂഷ നിർവ്വഹിച്ചു 1 കൊരി 3:6, അപ്പൊ.18:24-25. എ.ഡി 56 ൽ പൗലോസിൻ്റെ 2-ാം മിഷനറിയാത്രയിൽ ആയിരുന്നു ഈ സഭ സ്ഥാപിച്ചത്. 3-ാം മിഷനറിയാത്രയിലായിരുന്നു ഈ ലേഖനം എഴുതിയത്. അഖായ പ്രവിശ്യയിലെ സുപ്രധാന നഗരമായിരുന്നു കൊരിന്ത്. ഒരു തുറന്ന പട്ടണവും വാണിജ്യകേന്ദ്രവും ആയിരുന്നു കൊരിന്ത്. അനാശാസ്യ പ്രവർത്തനങ്ങൾ വളരെ ഉണ്ടായിരുന്ന ദേശമായിരുന്നു. കൊരീന്ത് പട്ടണം, ധാർമ്മിക നിയന്ത്രണങ്ങളിൽ നിന്ന് ഒഴിഞ്ഞ് പണം ധൂർത്ത് അടിച്ച് ലോകസുഖങ്ങളിൽ മുഴുകിയിരുന്നു. രാജ്യമായിരുന്നു കൊരിന്ത്. ഇത്തരം അധാർമ്മികത നിറഞ്ഞ ദേശത്ത് പൗലൊസ് അവിടെ സഭ സ്ഥാപിച്ചു എന്ന് പറയുന്നത് ദൈവീക നടത്തിപ്പായി നമുക്ക് കാണുവാൻ സാധിക്കും. ഇതിൽ നിന്നും മനസിലാക്കേണ്ടത് അത്രമാത്രം അധപതിച്ച്, അസാന്മമാർഗിക പട്ടണമായിരുന്ന കൊരീന്തിൽ പോലും പൗലോസ് സഭ സ്ഥാപിച്ചു എന്ന് പറയുമ്പോൾ ദൈവകൃപപ്രാപിച്ചാൽ അപ്പോസ്‌തലത്വം പ്രാപിച്ചാൽ എവിടെയും സഭ സ്ഥാപിക്കുവാൻ സാധിക്കും എന്ന് മനസ്സിലാക്കുവാൻ സാധിക്കുന്നു.
+
+
+            <!-- Back Button -->
+
+            <a
+                href="index.html"
+                class="back-button"
+            >
+                ← Back to News
+            </a>
+
+
+        </article>
+
+    </main>
+
+<section class="ad-section">
+
+    <a href="#" class="single-ad" target="_blank">
+        <img
+            src="Images/Expo 2027 Site Ad.png"
+            alt="Advertisement"
+        >
+    </a>
+
+</section>
+
+<section class="ad-section">
+
+    <a href="#" class="single-ad" target="_blank">
+        <img
+            src="Images/LT MA Site Ad.png"
+            alt="Advertisement"
+        >
+    </a>
+
+</section>
+
+   <!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container footer-content">
+
+        <div>
+
+            <h2>VOC TV CHANNEL - 24 HRS</h2>
+
+            <p class="malayalam">
+                സുവിശേഷം അതിവേഗം അനേകരിലേക്ക്
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <a href="#">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Disclaimer</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Contact</h3>
+
+            <p>📞 +91 9895116051</p>
+
+            <p>vocchannel24hrs@gmail.com</p>
+
+            <p>A Ministry of Shaju & Company Broadcasting Mission</p>
+            <p>Northern Bazar, Kunnamkulam. PIN - 680503</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 VOC TV Channel - 24 Hrs. All Rights Reserved.
+
+    </div>
+
+</footer>
+
+</body>
+
+</html>
+```
